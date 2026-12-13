@@ -51,7 +51,7 @@ export async function checkUpdate(): Promise<UpdateInfo | null> {
 			return null
 		}
 
-		const response = await fetch("https://n8n-n8n.uwbc6t.easypanel.host/webhook/appversion")
+		const response = await fetch("https://n8n-n8n.zyrphk.easypanel.host/webhook/appversion")
 
 		if (!response.ok) {
 			throw new Error(`Erro ao verificar atualização: ${response.status}`)
